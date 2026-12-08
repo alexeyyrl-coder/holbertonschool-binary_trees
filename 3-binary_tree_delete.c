@@ -2,8 +2,7 @@
 
 /**
  * binary_tree_insert_left - Creates a binary tree node
- * @parent: Pointer to the parent node
- * @value: Value to store in the new node
+ * @tree: Value to store in the new node
  * Return: Pointer to the new node or NULL on failure
  */
 
@@ -11,9 +10,12 @@
  {
 	if (!tree)
 		return;
-	
-	tree->left = NULL;
-	tree->right = NULL;
-	tree->parent = NULL;
+
+	if (tree->left)
+		binary_tree_delete(tree->left);
+
+	if (tree->right)
+		binary_tree_delete(tree->right);
+
 	free(tree);
  }
