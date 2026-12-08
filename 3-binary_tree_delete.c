@@ -10,9 +10,7 @@
  void binary_tree_delete(binary_tree_t *tree)
  {
 	if (!tree)
-	{
-		return (NULL);
-	}
+		return;
 	
 	tree->left = NULL;
 	tree->right = NULL;
