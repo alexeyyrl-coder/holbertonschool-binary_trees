@@ -10,18 +10,18 @@
 binary_tree_t *binary_tree_insert_left(binary_tree_t *parent, int value)
 {
 	binary_tree_t *nod;
-	
+
 	if (!parent)
 		return (NULL);
-	
+
 	nod = binary_tree_node(parent, value);
 	if (!nod)
 		return (NULL);
-	
+
 	if (parent->left)
 		parent->left->parent = nod;
 
-		
+
 	nod->left = parent->left;
 	parent->left = nod;
 
