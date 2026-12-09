@@ -1,5 +1,11 @@
 #include "binary_trees.h"
 
+/**
+ * height - Creates a binary tree node
+ * @tree: Value to store in the new node
+ * Return: Pointer to the new node or NULL on failure
+ */
+
 static int height(const binary_tree_t *tree)
 {
 	int left_height;
