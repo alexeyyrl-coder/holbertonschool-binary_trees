@@ -20,4 +20,8 @@ size_t binary_tree_leaves(const binary_tree_t *tree)
 	left_size = binary_tree_leaves(tree->left);
 	right_size = binary_tree_leaves(tree->right);
 
+	total_size = right_size + left_size;
+
+	return (total_size);
+
 }
