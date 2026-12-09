@@ -41,7 +41,6 @@ int binary_tree_is_perfect(const binary_tree_t *tree)
 	if (!tree->left && !tree->right)
 		return (1);
 
-		
 	left_height = height(tree->left);
 	right_height = height(tree->right);
 
